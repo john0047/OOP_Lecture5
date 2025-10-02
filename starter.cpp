@@ -25,7 +25,7 @@ namespace OOPCourse::Math{
 
 
 using OOPCourse::Math::add_and_log;
-using std::cout; using std::cin; using std::string;
+using std::cout; using std::cin; using std::string; using std::endl;
 
 // Main program
 int main()
@@ -77,7 +77,7 @@ int main()
 
 
     // TODO: Call 'add_and_log(15, 27)' and print the result.
-    add_and_log(15, 27);
+    cout << add_and_log(15, 27) << std::endl;
 
     return 0;
 }
